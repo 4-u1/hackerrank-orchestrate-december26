@@ -1,5 +1,10 @@
 # HackerRank Orchestrate - December 2026
 
+## About the Author
+
+**Name:** يزيد حمد الحارثي  
+**Specialization:** تطوير حلول الذكاء الاصطناعي
+
 ## Are the Campaigns Working?
 
 Build an agent that tells a marketing agency where to spend its clients’ remaining campaign budgets.
